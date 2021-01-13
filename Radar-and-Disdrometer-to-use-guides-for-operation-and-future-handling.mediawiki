@@ -96,17 +96,17 @@ Radar calibration: <!--{{internal:instruments:joyrad-94:rpg-fmcw-94-sp_cloud_rad
 
 <!--{{ :internal:instruments:joyrad-94:rpg_radar_antenna.png?375|Radomes of a RPG radar}}-->
 
-- Stop the measurements 
-- Loos the screws on the two antennas that connect the blowers to the antennas (red arrows).
-- Loos the screws connecting the withe blower tubes to the bower (blue arrows).   - 
-- Remove the blower tubes away
-- Loos the screws of the ring that holds the radome on top of antenna (black circles). Be careful the screws are nasty and fall easy and get lost.
-- Remove the ring and the old radomes
-- Put on the new radome - The old version of the radome was already circular. The new radome isn't it is a rectangular shape and has to be cut after mounting on the antenna.
-- Carefully screw the ring back on the antennas - recommended is to be two persons to do this, one holding the radome one screwing. There are no holes in the new radomes so the screwing has to 'drill' the holes in the radome. screwing Try to screw the always the screw on the opposite of the last one screwed. 
-- when screwing back the blower, be careful not scratching the new radome (blue circles).
-- last, attach the blower tubes back to the antennas (red arrows).
-- Do a new logbook entry!
+* Stop the measurements. 
+* Loosen the screws on the two antennas that connect the blowers to the antennas (red arrows).
+* Loosen the screws connecting the withe blower tubes to the bower (blue arrows).
+* Remove the blower tubes away.
+* Loos the screws of the ring that holds the radome on top of antenna (black circles). Be careful the screws are nasty and fall easily and get * lost.
+* Remove the ring and the old radomes.
+* Put on the new radome. The old version of the radome was already circular. The new radome has a rectangular shape and has to be cut after mounting on the antenna.
+* Carefully screw the ring back on the antennas. Recommended is to be two persons to do this, one holding the radome one screwing. There are no holes in the new radomes so the screwing has to ''drill'' the holes in the radome. screwing Try to screw the always the screw on the opposite of the last one screwed. 
+* when screwing back the blower, be careful not to scratch the new radome (blue circles).
+* last, attach the blower tubes back to the antennas (red arrows).
+* Do a new logbook entry!
 
 == How to define a new measurement mode (Chirp Table) ==
 - Click on [load host table] - check if the bracket at the top show (on Host PC)
