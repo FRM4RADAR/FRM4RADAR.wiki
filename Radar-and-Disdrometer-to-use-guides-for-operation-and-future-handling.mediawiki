@@ -142,16 +142,16 @@ The radar data processing is done using a matlab-code. What the code is doing an
 * [[https://github.com/igmk/w-radar/blob/master/README.md | README of the data processing code on GitHub]] 
 * [[https://github.com/igmk/w-radar | GITHUB repository of the w-band processing]]
 
-== Checked instrument performance using quicklooks ==
+== Checked instrument performance using quick-looks ==
 
-This entry refers to the quicklooks generated within the FRM4Radar project as well as for Joyrad94 operation starting 15th June 2019 at NyAlesund.
+This entry refers to the quick-looks generated within the FRM4Radar project as well as for Joyrad94 operation starting 15 June 2019 at Ny Alesund.
 
-* **Receiver temperature:** the radar receiver performance is stable for a receiver temperature range of 36°C ± 2°C
-* **Transmitter temperature:** the radar transmitter performance is stable for a transmitter temperature range of 38°C ± 2°C
-* **Transmitted power:** The range of  transmitted power is from 10-2 W to 2.5 W.
-* **Radar-PC temperature:** The Radar-PC inside the instrument controlling the instrument can be damaged for temperatures above 50°C and below 0°C. In case the temperature is too high the radar should shoot down and should not switched on for at least 30 minutes. In case the temperature has not cooled down some actions should be taken.
-* **Blower and heating status:** Bolwer and hearter prevent the radar antennas from icing and droplets on the radome. Therefore, their functionality should be checked together with the other parameters. Usually, the blower operation starts operating when the relative humidity is above a certain threshold (see last column of the radar chirp generator tap in the Host-PC software). Checking in parallel the measurements of the weather station might be help to see it it works correct. Heating should start when the temperature is around +2°C or lower.
-* **Weather station measurements:** The satiation measures several parameters such as temperature, air pressure, relative humidity, horizontal wind speed, wind direction, and rain rate. Such values might help to to identify issues caused by the ambient conditions outside of the radar - influence on system temperatures; heavy rain attenuate trasmitted signal and transmit power was adjusted; and many more
+* '''Receiver temperature''': the radar receiver performance is stable for a receiver temperature range of 36°C ± 2°C.
+* '''Transmitter temperature''': the radar transmitter performance is stable for a transmitter temperature range of 38°C ± 2°C.
+* '''Transmitted power''': The range of transmitted power is from 10-2 W to 2.5 W.
+* '''Radar-PC temperature''': The Radar-PC inside the instrument controlling the instrument can be damaged for temperatures above 50°C and below 0°C. In case the temperature is too high the radar should shoot down and should not switch on for at least 30 minutes. In case the temperature has not cooled down some actions should be taken.
+* '''Blower and heating status''': The blower and heater prevent the radar antennas from icing and droplets on the radome. Therefore, their functionality should be checked together with the other parameters. Usually, the blower operation starts operating when the relative humidity is above a certain threshold (see the last column of the radar chirp generator tap in the Host-PC software). Checking in parallel the measurements of the weather station might help to see if it works correctly. Heating should start when the temperature is around +2°C or lower.
+* '''Weather station measurements''': The satiation measures several parameters such as temperature, air pressure, relative humidity, horizontal wind speed, wind direction, and rain rate. Such values might help to identify issues caused by the ambient conditions outside of the radar - influence on system temperatures; heavy rain attenuate transmitted signal and transmit power was adjusted; and many more
 
 If issues are noticed make a new entry in the logbook!
 
