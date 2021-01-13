@@ -1,4 +1,4 @@
 
 ===== Radar Log-book =====
 
-  * If you log information
+*If you log information
