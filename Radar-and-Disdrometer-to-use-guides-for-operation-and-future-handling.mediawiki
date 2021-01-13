@@ -167,49 +167,42 @@ The '''password''' and '''user name''' of the single radar Host-PC and Radar-PC 
 |**MIRAC-A** | [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:mirac:mirac-a_readme | see MIRAC-A reedme page]]  | **password:** $-mirac                   | TeamViewer |
 |**MIRAC-A** | [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:mirac:mirac-a_readme | see MIRAC-A reedme page]]  | **user:** PSG \\ **password:** FMCW | RemoteDesktop & \\ Windows access |
 
-== What if radar doesn't respond ==
+== What if the radar does not respond ==
 
 <!--{{ :internal:instruments:joyrad-94:img_7553.jpg?300}}-->
 
-* Here is are some instructions <!--{{:internal:instruments:joyrad-94:what_if_problem.pdf|Restart_radar_software}}-->
-* **Note**! After rebooting radar PC it can take a while (20 min) before connection is established again.
-* On/off switch on the radar (in case need to restart by force):
+* Here is are some instructions. <!--{{:internal:instruments:joyrad-94:what_if_problem.pdf|Restart_radar_software}}-->
+* '''Note!''' After rebooting radar PC it can take a while (20 min) before the connection is established again.
+* On/off switch on the radar (in case need to restart by force).
 
 
 == Lost Connection between Host-PC and Radar-PC ==
 
-- Restart the software on the Host-PC
-    * After restart the connection between Host-PC and Radar-PC is back, start the measurements again ("M|->"-button in the radar software)  
-- Connected to through “Remote Desktop"-connector to connect to the "Radar-PC" (The “Remote Desktop"-connector should appear if you type it in the search option of windows)
-- Restarted the radar software on the Radar-PC. 
-      * If the restart does not work, open the TaskManager to terminate the "Radar-software" and then restart the "Radar-software" on the Radar-PC again 
-- Restarted the "Radar-software" on the "Host-PC" and the connection was on again.
-- The connection between "Host-PC" and "Radar-PC" is back if behind "Server" the IP-address is shown (black on top of the software)
+* Restart the software on the Host-PC.
+** After restarting the connection between Host-PC and Radar-PC is back, start the measurements again ('''M|->'''-button in the radar software).  
+* Connected to through ''Remote Desktop''-connector to connect to the ''Radar-PC'' (The ''Remote Desktop''-connector should appear if you type it in the search option of windows)
+* Restarted the radar software on the Radar-PC. 
+** If the restart does not work, open the Task Manager to terminate the ''Radar-software'' and then restart the ''Radar-software'' on the Radar-PC again. 
+* Restarted the ''Radar-software'' on the ''Host-PC'' and the connection was on again.
+* The connection between ''Host-PC'' and ''Radar-PC'' is back if behind "Server" the IP-address is shown (black on top of the software).
 
 
 == Performance of the Dicke switch ==
 
 Every so often, the instrument does an internal calibration using the Dicke switch to correct for the changes in the receiver gain. If the performance of the Dicke switch is degrading, there starts to become issues with the 89 GHz brightness temperature. According to AM/RPG, up to 10 K is not an issue for the active channel. To mitigate for the Dicke switch:
 
-- Connect to the radar PC
-- Go to Configuration tab on the radar software
-- Adjust the Calib. Delay values (see picture)
-    * In the case the Dicke switch closes slowly: Calib. Delay (Close) gives the delay, that specifies a time period between sending the closing command to the Dicke switch and sampling. 
-    * In the case the Dicke switch opens slowly: Calib. Delay (Open) is the delay is between sending the opening command to the Dicke switch (after the periodical calibration) and sampling.
-    * Both delays are automatically applied to measurements and the calibration process.
+* Connect to the radar PC
+* Go to '''Configuration''' tab on the radar software
+* Adjust the Calib. Delay values (see picture)
+** In the case the Dicke switch closes slowly: Calib. Delay (Close) gives the delay, which specifies a time period between sending the closing command to the Dicke switch and sampling. 
+** In the case the Dicke switch opens slowly: Calib. Delay (Open) is the delay is between sending the opening command to the Dicke switch (after the periodical calibration) and sampling.
+** Both delays are automatically applied to measurements and the calibration process.
 
 <!--{{:internal:instruments:wband_radars:screenshot_from_2020-01-24_11-30-19.png?nolink&600|}}-->
 
 The time interval for the internal calibration is set in the MDF file:
 
 <!--{{:internal:instruments:wband_radars:screenshot_from_2020-01-24_11-37-33.png?nolink&400|}}-->
-
-
-
-
-
-
-
 
  
 
