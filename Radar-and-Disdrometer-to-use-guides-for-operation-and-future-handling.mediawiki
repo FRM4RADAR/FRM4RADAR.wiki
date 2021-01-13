@@ -157,9 +157,9 @@ If issues are noticed make a new entry in the logbook!
 
 == Problems and Solutions ==
 
-In the following some solutions to known problems are listed. PLEASE update these list if you found a solution to a problem which is not listed below
+In the following, some solutions to known problems are listed. '''PLEASE''' update this list if you found a solution to a problem that is not listed below
 
-The **password** and **user name** of the single radar Host-PC and Radar-PC is listed in the instrument specific wiki page. To connect remotely to the Host-PC and probably further to the Radar-PC of the instrument they have to be know. Connections are made either via TeamViewer or Remote Desktop. 
+The '''password''' and '''user name''' of the single radar Host-PC and Radar-PC is listed on the instrument specific wiki page. To connect remotely to the Host-PC and probably further to the Radar-PC of the instrument they have to be known. Connections are made either via TeamViewer or Remote Desktop. 
 
 ^Radar ^ Connect remotely to Host-PC ^ Host-PC --> Radar-PC ^ Used tool  ^
 |**JoyRad94**| [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:joyrad-94:joyrad-94_readme | see JoyRad94 reedme page]] | **password:** $-mirac                   | TeamViewer |
