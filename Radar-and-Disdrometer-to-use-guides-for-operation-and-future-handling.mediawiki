@@ -2,8 +2,8 @@
 
 [BA] It is recommended that each site maintain a log-book. Below some of the main points that should be included in the log-book.
 
-*If you log information, please ''''name tag and date your entry'''' (The button ''''insert signature'''' on top does this for you)
-* If you start measurements, '''note''' down which '''MDF''' is used and which '''chirp table is used''' in the MDF AND update the table on top of the logbook
+*If you log information, please '''name tag and date your entry''' <!--(The button '''''insert signature''''' on top does this for you)-->
+* If you start measurements, note down which '''MDF''' is used and which '''chirp table is used''' in the MDF and update the table on top of the logbook
 * '''Keep the format''' (e.g., header font, bullet points)
 * Note radar performance issues
 * Note changes of the measurement configuration
@@ -15,21 +15,26 @@
 
 == Transport infomation ==
 
-If the radar must be transported, it is necessary to switch off the radar PC to avoid damage on the internal PC during transport. Therefore go to the tab *configuration* and click in shut down radar PC. An example of the size of the boxes and weight are given below (both fore the newest version of the radar)
+If the radar must be transported, it is necessary to switch off the radar PC to avoid damage to the internal PC during transport. Therefore go to the tab '''Configuration''' and click on '''Shut down radar PC'''. <!--Note to Bogdan: Add an image from software-->
 
-* Radar Box: L 130cm  x W 110 cm x H 120 cm; weight ~235 kg  --  Supplementary Material Box: L 140 cm x W 120 cm x H 90 cm ; weight ~120 kg (newest radar version)
-* Radar Box: L 124 cm x W 70 cm  x H 119 cm; weight ~152 kg  --  Supplementary Material Box: L 136 cm x W 116 cm x H 104 cm; weight ~215 kg (Joyrad94)
+An example of the size of the boxes and weight are given below (both for the newest version of the radar)
+
+* Radar Box: L 130cm  x W 110 cm x H 120 cm; weight ~235 kg 
+**Supplementary Material Box: L 140 cm x W 120 cm x H 90 cm ; weight ~120 kg (newest radar version)
+* Radar Box: L 124 cm x W 70 cm  x H 119 cm; weight ~152 kg
+**Supplementary Material Box: L 136 cm x W 116 cm x H 104 cm; weight ~215 kg (Joyrad94)
 
 == General info over Radar components ==
 
 The RPG W-band radar is made of two different units: 
-* the main instrument, that is the radar, has its own operative system that operates the measurements. The operating system is installed on the RADAR-PC and can be reached from the control unit (HOST-PC).
-* the control unit, that is the HOST PC, whose scope is to collect the data measured and controls program that defines in which kind the measurements are performed. On the HOST-PC the measurements are stored.
-* Reaching the RADAR-PC from the HOST-PC: The RADAR-PC can be reached from the HOST-PC using remote desktop or Teamviewer (see radar specific information). Files can be transferred by the RPG software on the HOST-PC.
+* '''the main instrument''', the radar, has its own operative system that operates the measurements. The operating system is installed on the RADAR-PC and can be reached from the control unit (HOST-PC).
+* '''the control unit''', that is the HOST PC, whose scope is to collect the data measured and controls program that defines in which kind the measurements are performed. On the HOST-PC the measurements are stored.
+
+Reaching the RADAR-PC from the HOST-PC: The RADAR-PC can be reached from the HOST-PC using remote desktop or Teamviewer (see radar specific information). Files can be transferred by the RPG software on the HOST-PC.
 
 Additionally, this directory also contains the following two important executable files:
-* C:\RPG-FMWC-R\FMCW_R.exe: this is the executable that operates the instrument.
-* D:\RPG-FMCW\FMCW_H.exe: this is the executable of the software that operates the measurements on the HOST PC.
+* ''C:\RPG-FMWC-R\FMCW_R.exe'' this is the executable that operates the instrument.
+* ''D:\RPG-FMCW\FMCW_H.exe'' this is the executable of the software that operates the measurements on the HOST PC.
 
 In general, the internal RADAR-PC produces level 0 and level 1 files that are then transferred to the software on the HOST-PC. The data can be stored both on the RADAR-PC and the HOST-PC. Default is to store the data only on the HOST-PC due to large data files and a little storage capacity of the RADAR-PC.
 
@@ -37,17 +42,18 @@ In general, the internal RADAR-PC produces level 0 and level 1 files that are th
 
 <!-- {{ :internal:instruments:joyrad-94:rpg_radar_software.jpg?675|Example of the interface of the Host-PC-sortware to control the radar operation}}  -->
 
-NOTE: before starting the radar the first time on a new site leave it at least 1 hour to adjust to the ambient temperature. This helps the Radar-PC and other components to work probably.
+'''''NOTE: Before starting the radar the first time on a new site leave it at least 1 hour to adjust to the ambient temperature. This helps the Radar-PC and other components to work probably.'''''
 
-The radar starts when all the plugs are plugged in and the [ON] button is pressed. The blower should work, the transmission of the radar has to be switched on in the HOST-PC software
-  - Connect the optical fiber cable to the HOST-PC - the lights on the connector should blink and indicate the right connection of the fiber cables
-  - Open the the HOST-PC software (FMCW_H.exe, icon on the HOST-PC desktop)
-  - Check if the connection to the RADAR-PC is recognized by the software. This can take several minutes. If the connection is established, the black bar on top of the Software-window shows some numbers behind "Server(ID-Adress of the RADAR-PC):" Second Check: When clicking on the "Radar Status"-Tab in the HOST-PC software the table on this side should show already information from GPS, weather station, etc.
-  - Start measurements by selecting a Chirp-Table in the "Configuration & Control"-Tab. Use an already existing one. To Generate an new one see **Define new Measurement mode (Chirp Table)** section.
-  - Click start measurement button "M|->" on top of the main window 
-  - Select a *.mdf and click on start (Drag and drop with the mouse on the picture of the radar does work, too)
-  - The measurements started successful if in the -<Radar Monitoring>- the first measurements start to appear.
-  - Do a new logbook entry!
+The radar starts when all the plugs are plugged in and the '''[ON]''' button is pressed. The blower should work, the transmission of the radar has to be switched on in the HOST-PC software.
+* Connect the optical fiber cable to the HOST-PC. The lights on the connector should blink and indicate the right connection of the fiber cables
+* Open the HOST-PC software (''FMCW_H.exe'' icon on the HOST-PC desktop)
+* Check if the connection to the RADAR-PC is recognized by the software. This can take several minutes. 
+**If the connection is established, the black bar on top of the software-window shows some numbers behind "Server(ID-Adress of the RADAR-PC):" **Second Check: When clicking on the '''Radar Status''' Tab in the HOST-PC software the table show already the information from GPS, weather station, etc.
+* Start measurements by selecting a '''Chirp-Table''' in the '''Configuration & Control''' tab. Use an already existing one. To Generate an new chirp table see [[#Define new Measurement mode (Chirp Table)]] section.
+* Click start measurement button "M|->" on top of the main window 
+* Select a *.mdf and click on start (Drag and drop with the mouse on the picture of the radar does work, too)
+* The measurements started successful if in the -<Radar Monitoring>- the first measurements start to appear.
+* Do a new logbook entry!
 
 == Radar-software manuals ==
 
