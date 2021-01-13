@@ -1,7 +1,7 @@
 ===== Radar Log-book =====
 
-* If you log information, please **name tag and date your entry** (The button 'insert signature' on top does this for you)
-* If you start measurements, **note** down which **MDF** is used and which **chirp table is used** in the MDF AND update the table on top of the logbook
+* If you log information, please ''''name tag and date your entry'''' (The button ''''insert signature'''' on top does this for you)
+* If you start measurements, '''note''' down which '''MDF''' is used and which '''chirp table is used''' in the MDF AND update the table on top of the logbook
 * **Keep the format** (header font, bullet points, etc.)
 * Note radar performance issues
 * Note changes of the measurement configuration
