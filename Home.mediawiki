@@ -1,0 +1,215 @@
+
+===== Radar Log-book =====
+
+  * If you log information, please **name tag and date your entry** (The button 'insert signature' on top does this for you)
+  * If you start measurements, **note** down which **MDF** is used and which **chirp table is used** in the MDF AND update the table on top of the logbook
+  * **Keep the format** (header font, bullet points, etc.)
+  * Note radar performance issues
+  * Note changes of the measurement configuration
+  * Note software updates
+  * Note hardware updates
+  * Note solutions to issues if solution is known
+
+===== Transport infomation =====
+
+ If the radar must be transported, it is necessary to switch off the radar PC to avoid damage on the internal PC during transport. Therefore go to the tab *configuration* and click in shut down radar PC. An example of the size of the boxes and weight are given below (both fore the newest version of the radar)
+
+  * Radar Box: L 130cm  x W 110 cm x H 120 cm; weight ~235 kg  --  Supplementary Material Box: L 140 cm x W 120 cm x H 90 cm ; weight ~120 kg (newest radar version)
+  * Radar Box: L 124 cm x W 70 cm  x H 119 cm; weight ~152 kg  --  Supplementary Material Box: L 136 cm x W 116 cm x H 104 cm; weight ~215 kg (Joyrad94)
+
+
+
+
+
+
+
+
+
+
+
+
+
+===== General info over Radar components =====
+
+The RPG W-band radar is made of two different units: 
+  - the main instrument, that is the radar, has its own operative system that operates the measurements. The operating system is installed on the RADAR-PC and can be reached from the control unit (HOST-PC).
+  - the control unit, that is the HOST PC, whose scope is to collect the data measured and controls program that defines in which kind the measurements are performed. On the HOST-PC the measurements are stored.
+  - Reaching the RADAR-PC from the HOST-PC: The RADAR-PC can be reached from the HOST-PC using remote desktop or Teamviewer (see radar specific information). Files can be transferred by the RPG software on the HOST-PC.
+
+Additionally, this directory also contains the following two important executable files:
+  - **C:\RPG-FMWC-R\FMCW_R.exe**: this is the executable that operates the instrument.
+  - **D:\RPG-FMCW\FMCW_H.exe**: this is the executable of the software that operates the measurements on the HOST PC.
+In general, the internal RADAR-PC produces level 0 and level 1 files that are then transferred to the software on the HOST-PC. The data can be stored both on the RADAR-PC and the HOST-PC. Default is to store the data only on the HOST-PC due to large data files and a little storage capacity of the RADAR--PC.
+
+===== Starting the Radar Measurements =====
+
+{{ :internal:instruments:joyrad-94:rpg_radar_software.jpg?675|Example of the interface of the Host-PC-sortware to control the radar operation}}
+
+NOTE: before starting the radar the first time on a new site leave it at least 1 hour to adjust to the ambient temperature. This helps the Radar-PC and other components to work probably.
+
+The radar starts when all the plugs are plugged in and the [ON] button is pressed. The blower should work, the transmission of the radar has to be switched on in the HOST-PC software
+  - Connect the optical fiber cable to the HOST-PC - the lights on the connector should blink and indicate the right connection of the fiber cables
+  - Open the the HOST-PC software (FMCW_H.exe, icon on the HOST-PC desktop)
+  - Check if the connection to the RADAR-PC is recognized by the software. This can take several minutes. If the connection is established, the black bar on top of the Software-window shows some numbers behind "Server(ID-Adress of the RADAR-PC):" Second Check: When clicking on the "Radar Status"-Tab in the HOST-PC software the table on this side should show already information from GPS, weather station, etc.
+  - Start measurements by selecting a Chirp-Table in the "Configuration & Control"-Tab. Use an already existing one. To Generate an new one see **Define new Measurement mode (Chirp Table)** section.
+  - Click start measurement button "M|->" on top of the main window 
+  - Select a *.mdf and click on start (Drag and drop with the mouse on the picture of the radar does work, too)
+  - The measurements started successful if in the -<Radar Monitoring>- the first measurements start to appear.
+  - Do a new logbook entry!
+
+===== Radar-software manuals =====
+
+To run the radar a Software on the HOST-PC and RADAR-CP is installed. These software gets an update from time to time. The update is either done by RPG if they have remote access to the HOST-PC or has to be done manually by a person. To get know what the current version of the software is doing and how the binary-data-output is organized see the following manuals:  
+
+  * {{ :internal:instruments:joyrad-94:rpg-fmcw-instrument_manual.pdf |V1}}
+  * {{ :internal:instruments:joyrad-94:rpg-fmcw-instrument_manual_v2.pdf |V2}}
+  * {{ :internal:instruments:joyrad-94:rpg-fmcw-operation_and_sw_manual_v3.pdf |V3}}
+  * {{ :internal:instruments:wband_radars:rpg-fmcw-operation_and_sw_manual_v3.60.pdf | v3.60}}
+
+
+===== How to update the radar software =====
+
+Generally, the software update procedure is described well in the software-manuals. So please follow the description in the latest manual above. However, some points for the update should be follower and followed for future updates:
+  * Do **not overwrite** the already **running software** version. In case the newer version has bugs, the old version can only be recovered when the older version kept!   
+  * Do rename the running '*.exe' and **add the version** number to the '*.exe' (*vX.Y.exe).
+  * Do a new logbook entry!
+So the documentation and a re-tractability of the software updates/operation can be guarantied.    
+ 
+===== Quit the measurements/Shut down the radar =====
+
+   * To stop measurements click on "Terminate Measurement" button "|->M"
+   * To shut down the radar, click on the "Shutdown radar" button (on the host software)
+   * To force a stop the radar can also be switched of pressing the button at the radar directly (VERY LAST OPTION!)
+
+
+
+===== How to perform a receiver calibration with liquid Nitrogen =====
+
+  - Stop measurements (the "M->|" button, terminate measurements, on the top of the software window)
+  - Go to the "Radar Calibration"-Tab in the radar software and click [Start Calibration]
+    * The software tells you all the steps of the "Radar Calibration"
+  - Put on the hot target on the receiver (ambient temperature target on the receiver antenna). Wait 5 minutes before you continue and press the [Continue Cal.] button give the target enough time to get its equilibrium temperature (perhaps switching on the blower helps). Use some tape to fix the target on the Rx-Antenna.
+  - Remove hot target and put the N2 calibration target in place. Put on the Target first and then fill in the liquid Nitrogen
+  - Press the [Continue Cal.]
+  - The "Program" tells you that the Calibration is performed and applied to the measurements
+  - Restart the measurements (the "M|->" button, start measurements, on the top of the software window)
+  - Do a new logbook entry!
+
+Radar calibration: {{internal:instruments:joyrad-94:rpg-fmcw-94-sp_cloud_radar_calibrations.pdf|}}
+
+
+===== How to change radomes =====
+
+{{ :internal:instruments:joyrad-94:rpg_radar_antenna.png?375|Radomes of a RPG radar}}
+
+  - Stop the measurements 
+  - Loos the screws on the two antennas that connect the blowers to the antennas (red arrows).
+  - Loos the screws connecting the withe blower tubes to the bower (blue arrows).   - 
+  - Remove the blower tubes away
+  - Loos the screws of the ring that holds the radome on top of antenna (black circles). Be careful the screws are nasty and fall easy and get lost.
+  - Remove the ring and the old radomes
+  - Put on the new radome - The old version of the radome was already circular. The new radome isn't it is a rectangular shape and has to be cut after mounting on the antenna.
+  - Carefully screw the ring back on the antennas - recommended is to be two persons to do this, one holding the radome one screwing. There are no holes in the new radomes so the screwing has to 'drill' the holes in the radome. screwing Try to screw the always the screw on the opposite of the last one screwed. 
+  - when screwing back the blower, be careful not scratching the new radome (blue circles).
+  - last, attach the blower tubes back to the antennas (red arrows).
+  - Do a new logbook entry!
+
+
+===== How to define a new measurement mode (Chirp Table) =====
+  - Click on [load host table] - check if the bracket at the top show (on Host PC)
+  - Click on [store Radar Table to Host]
+  - From drop-down menu -<Chirp Program>- list select one of the existing chirp tables
+  - Click [Copy Prog.] to copy the existing chirp table
+    * Be aware that ONLY 10 chirp tables can be saved in the software. If more are defined an old one has to be overwritten 
+  - From the drop-down menu in -<Chirp program List>- select the last "chirp table" (the one just copied before), click on the bar [Progame name] and rename the copied chirp table and then click [Save Program] 
+  - Select the renamed chirp table and modify it from Chirp Table generator 
+    - **ATTENTION:** check if behind the Chirp Table generator "(on Host PC)" is written!
+    - **ATTENTION:** To secure future data from so called Second Trip Echoes ('Ghost Echoes' in the measurements) set the max. Range as close to the maximum of the defined chirp table (Figure above see 'Anti Aliaising max. Rangesing', but naming can also be varying)  
+    - only the grey boxes can be modified 
+    - if a parameter is changed the other parameters will adjust according to the change you did (changes are visible when clicking in a new box). 
+  - After the modification click on [Save Program] in the section -<Chirp program List>- 
+  - Click [Send list to Radar] from section -<Chirp program List>- to mirror all chirp tables on the "HOST-PC" on the "RRADAR-PC". It ask for a administrator password 
+  - Click **-<MBF/MDF>-** button from the main window (Folder-Icon with MDF on it), on the "General" Tab select the following options: 
+    - In the "General"-Tab in the -<Cirp Program>- section select a previously crate Chirp Program
+    - In the "General"-Tab in the -<Calibration>- section select a calibration interval in which the instrument does some internal calibration (1000 sec is a good value)
+    - In the "General"-Tab in the -<Measurement>- section **UN-CHECK -<Anti-Aliaising enables> (Currently this option is not working in in the software - 2019.07) **
+    - In the "General"-Tab in the -<Measurement>- section select a "Noise Filter": 0.0 if all the noise in each range gate should be stored in the Doppler spectrum (*.LV0) and *.LV1 data -> RPG recommends to use at least 6.0 (units dB). The software will only store range gates if data above the set "Noise Filter". 
+    - In the "General"-Tab in the -<Data Files>- section to __check__ the options -<Level 0>- , -<Level 1>-  and -<Enable Spectral Compression>- if you wish (NyAlesund data are not Compressed!). The -<Enable Spectral Compression>-option cuts out the noise from spectra and NaNs are stored instead.
+    - RPG recommends in the "General"-Tab in the -<Data Files>- section to __check__ -<File Backup on Radar>-. So back-ups of all measurements are stored on the "Radar-PC". If the space on the "Radar-PC" is full no backups are stored and all the measurements are only stored on the "Host-PC". So if this option is used empty the disc of the "Radar-PC" from time to time. 
+    - In the "MDF/MBF"-Tab press [store MDF] and save it with desired name. (Recommendation: MDFs and Chirp Tables should have similar names. This helps to identify the connection between MDF and Chirp Table).
+  - Click start measurement button "M|->" on top of the main window 
+  - Select the new created *.mdf and click on start (Dreck and drop with the mouse does also work)
+  - The measurements started successful if in the -<Radar Monitoring>- the first measurements stat to appear.
+  - Do a new logbook entry!
+
+
+===== Radar data processing =====
+
+The radar data processing is done using a matlab-code. What the code is doing and where it is located can be found in the instrument specific wiki pages.
+  * [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:wband_radars:rpg_fmcw_dataprocessing | WIKI-page - RPG radar processing]]
+  * [[https://github.com/igmk/w-radar/blob/master/README.md | README of the data processing code on GitHub]] 
+  * [[https://github.com/igmk/w-radar | GITHUB repository of the w-band processing]]
+
+===== Checked instrument performance using quicklooks =====
+
+This entry refers to the quicklooks generated within the FRM4Radar project as well as for Joyrad94 operation starting 15th June 2019 at NyAlesund.
+
+  * **Receiver temperature:** the radar receiver performance is stable for a receiver temperature range of 36°C ± 2°C
+  * **Transmitter temperature:** the radar transmitter performance is stable for a transmitter temperature range of 38°C ± 2°C
+  * **Transmitted power:** The range of  transmitted power is from 10-2 W to 2.5 W.
+  * **Radar-PC temperature:** The Radar-PC inside the instrument controlling the instrument can be damaged for temperatures above 50°C and below 0°C. In case the temperature is too high the radar should shoot down and should not switched on for at least 30 minutes. In case the temperature has not cooled down some actions should be taken.
+  * **Blower and heating status:** Bolwer and hearter prevent the radar antennas from icing and droplets on the radome. Therefore, their functionality should be checked together with the other parameters. Usually, the blower operation starts operating when the relative humidity is above a certain threshold (see last column of the radar chirp generator tap in the Host-PC software). Checking in parallel the measurements of the weather station might be help to see it it works correct. Heating should start when the temperature is around +2°C or lower.
+  * **Weather station measurements:** The satiation measures several parameters such as temperature, air pressure, relative humidity, horizontal wind speed, wind direction, and rain rate. Such values might help to to identify issues caused by the ambient conditions outside of the radar - influence on system temperatures; heavy rain attenuate trasmitted signal and transmit power was adjusted; and many more
+
+If issues are noticed make a new entry in the logbook!
+===== Problems and Solutions =====
+
+In the following some solutions to known problems are listed. PLEASE update these list if you found a solution to a problem which is not listed below
+
+The **password** and **user name** of the single radar Host-PC and Radar-PC is listed in the instrument specific wiki page. To connect remotely to the Host-PC and probably further to the Radar-PC of the instrument they have to be know. Connections are made either via TeamViewer or Remote Desktop. 
+
+^Radar ^ Connect remotely to Host-PC ^ Host-PC --> Radar-PC ^ Used tool  ^
+|**JoyRad94**| [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:joyrad-94:joyrad-94_readme | see JoyRad94 reedme page]] | **password:** $-mirac                   | TeamViewer |
+|**JoyRad94**| [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:joyrad-94:joyrad-94_readme | see JoyRad94 reedme page]] | **user:** PSG \\ **password:** FMCW | RemoteDesktop & \\ Windows access|
+|**MIRAC-A** | [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:mirac:mirac-a_readme | see MIRAC-A reedme page]]  | **password:** $-mirac                   | TeamViewer |
+|**MIRAC-A** | [[http://gop.meteo.uni-koeln.de/ag_crewell/doku.php?id=internal:instruments:mirac:mirac-a_readme | see MIRAC-A reedme page]]  | **user:** PSG \\ **password:** FMCW | RemoteDesktop & \\ Windows access |
+
+
+
+==== What if radar doesn't respond ====
+
+{{ :internal:instruments:joyrad-94:img_7553.jpg?300}}
+
+  * Here is are some instructions {{:internal:instruments:joyrad-94:what_if_problem.pdf|Restart_radar_software}}
+  * **Note**! After rebooting radar PC it can take a while (20 min) before connection is established again.
+  * On/off switch on the radar (in case need to restart by force):
+
+
+
+==== Lost Connection between Host-PC and Radar-PC ====
+
+  - Restart the software on the Host-PC
+    * After restart the connection between Host-PC and Radar-PC is back, start the measurements again ("M|->"-button in the radar software)  
+  - Connected to through “Remote Desktop"-connector to connect to the "Radar-PC" (The “Remote Desktop"-connector should appear if you type it in the search option of windows)
+    - Restarted the radar software on the Radar-PC. 
+      * If the restart does not work, open the TaskManager to terminate the "Radar-software" and then restart the "Radar-software" on the Radar-PC again 
+    - Restarted the "Radar-software" on the "Host-PC" and the connection was on again.
+  - The connection between "Host-PC" and "Radar-PC" is back if behind "Server" the IP-address is shown (black on top of the software)
+
+
+==== Performance of the Dicke switch ====
+
+Every so often, the instrument does an internal calibration using the Dicke switch to correct for the changes in the receiver gain. If the performance of the Dicke switch is degrading, there starts to become issues with the 89 GHz brightness temperature. According to AM/RPG, up to 10 K is not an issue for the active channel. To mitigate for the Dicke switch:
+
+  - Connect to the radar PC
+  - Go to Configuration tab on the radar software
+  - Adjust the Calib. Delay values (see picture)
+    * In the case the Dicke switch closes slowly: Calib. Delay (Close) gives the delay, that specifies a time period between sending the closing command to the Dicke switch and sampling. 
+    * In the case the Dicke switch opens slowly: Calib. Delay (Open) is the delay is between sending the opening command to the Dicke switch (after the periodical calibration) and sampling.
+    * Both delays are automatically applied to measurements and the calibration process.
+
+{{:internal:instruments:wband_radars:screenshot_from_2020-01-24_11-30-19.png?nolink&600|}}
+
+The time interval for the internal calibration is set in the MDF file:
+
+{{:internal:instruments:wband_radars:screenshot_from_2020-01-24_11-37-33.png?nolink&400|}}
