@@ -80,15 +80,15 @@ Generally, the software update procedure is described well in the software-manua
 
 == How to perform a receiver calibration with liquid Nitrogen ==
 
-- Stop measurements (the "M->|" button, terminate measurements, on the top of the software window)
-- Go to the "Radar Calibration"-Tab in the radar software and click [Start Calibration]
-* The software tells you all the steps of the "Radar Calibration"
-- Put on the hot target on the receiver (ambient temperature target on the receiver antenna). Wait 5 minutes before you continue and press the [Continue Cal.] button give the target enough time to get its equilibrium temperature (perhaps switching on the blower helps). Use some tape to fix the target on the Rx-Antenna.
-- Remove hot target and put the N2 calibration target in place. Put on the Target first and then fill in the liquid Nitrogen
-- Press the [Continue Cal.]
-- The "Program" tells you that the Calibration is performed and applied to the measurements
-- Restart the measurements (the "M|->" button, start measurements, on the top of the software window)
-- Do a new logbook entry!
+* Stop measurements (the '''M->|''' button, terminate measurements, on the top of the software window).
+* Go to the '''Radar Calibration'''-Tab in the radar software and click '''[Start Calibration]'''.
+* The software tells you all the steps of the '''Radar Calibration'''.
+* Put on the hot target on the receiver (ambient temperature target on the receiver antenna). Wait 5 minutes before you continue and press the '''[Continue Cal.]''' button to give the target enough time to get its equilibrium temperature (perhaps switching on the blower helps). Use some tape to fix the target on the Rx-Antenna.
+* Remove the hot target and put the liquid Nitrogen calibration target in place. Put on the Target first and then fill in the liquid Nitrogen.
+* Press the '''[Continue Cal.]'''.
+* The '''Program''' tells you that the Calibration is performed and applied to the measurements.
+* Restart the measurements (the '''M|->''' button, start measurements, on the top of the software window).
+* Do a new logbook entry!
 
 Radar calibration: <!--{{internal:instruments:joyrad-94:rpg-fmcw-94-sp_cloud_radar_calibrations.pdf|}}-->
 
