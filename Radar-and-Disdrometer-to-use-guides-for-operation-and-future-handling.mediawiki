@@ -50,14 +50,14 @@ The radar starts when all the plugs are plugged in and the '''[ON]''' button is 
 * Check if the connection to the RADAR-PC is recognized by the software. This can take several minutes. 
 **If the connection is established, the black bar on top of the software-window shows some numbers behind "Server(ID-Adress of the RADAR-PC):" **Second Check: When clicking on the '''Radar Status''' Tab in the HOST-PC software the table show already the information from GPS, weather station, etc.
 * Start measurements by selecting a '''Chirp-Table''' in the '''Configuration & Control''' tab. Use an already existing one. To Generate an new chirp table see [[#Define new Measurement mode (Chirp Table)]] section.
-* Click start measurement button "M|->" on top of the main window 
-* Select a *.mdf and click on start (Drag and drop with the mouse on the picture of the radar does work, too)
-* The measurements started successful if in the -<Radar Monitoring>- the first measurements start to appear.
+* Click start measurement button '''M|->''' on top of the main window 
+* Select a '''*.mdf''' and click on start (Drag and drop with the mouse on the picture of the radar does work, too)
+* The measurements started successfully if in the '''-<Radar Monitoring>-''' the first measurements start to appear.
 * Do a new logbook entry!
 
 == Radar-software manuals ==
 
-To run the radar a Software on the HOST-PC and RADAR-CP is installed. These software gets an update from time to time. The update is either done by RPG if they have remote access to the HOST-PC or has to be done manually by a person. To get know what the current version of the software is doing and how the binary-data-output is organized see the following manuals:  
+To run the radar a Software on the HOST-PC and RADAR-CP is installed. These software gets an update from time to time. The update is either done by RPG if they have remote access to the HOST-PC or has to be done manually by a person. To get details about the current version of the software and how the binary-data-output is organized see the following manuals:  
 
 <!--   * {{ :internal:instruments:joyrad-94:rpg-fmcw-instrument_manual.pdf |V1}}  -->
 <!--   * {{ :internal:instruments:joyrad-94:rpg-fmcw-instrument_manual_v2.pdf |V2}}  -->
@@ -66,11 +66,10 @@ To run the radar a Software on the HOST-PC and RADAR-CP is installed. These soft
 
 == How to update the radar software ==
 
-Generally, the software update procedure is described well in the software-manuals. So please follow the description in the latest manual above. However, some points for the update should be follower and followed for future updates:
-* Do **not overwrite** the already **running software** version. In case the newer version has bugs, the old version can only be recovered when the older version kept!   
-* Do rename the running '*.exe' and **add the version** number to the '*.exe' (*vX.Y.exe).
-* Do a new logbook entry!
-So the documentation and a re-tractability of the software updates/operation can be guarantied.   
+Generally, the software update procedure is described well in the software-manuals. So please follow the description in the latest manual above. However, some points for the update should be followed for future updates:
+* Do '''not overwrite''' the already '''running software''' version. In case the newer version has bugs, the old version can only be recovered when the older version kept!   
+* Do rename the running '''*.exe''' and '''add the version''' number to the '''*.exe''' (*vX.Y.exe).
+* Do a new logbook entry! So the documentation and a re-tractability of the software updates/operation can be guarantied.   
 
 == Quit the measurements/Shut down the radar ==
 
