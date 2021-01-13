@@ -109,31 +109,31 @@ Radar calibration: <!--{{internal:instruments:joyrad-94:rpg-fmcw-94-sp_cloud_rad
 * Do a new logbook entry!
 
 == How to define a new measurement mode (Chirp Table) ==
-- Click on [load host table] - check if the bracket at the top show (on Host PC)
-- Click on [store Radar Table to Host]
-- From drop-down menu -<Chirp Program>- list select one of the existing chirp tables
-- Click [Copy Prog.] to copy the existing chirp table
-    * Be aware that ONLY 10 chirp tables can be saved in the software. If more are defined an old one has to be overwritten 
-- From the drop-down menu in -<Chirp program List>- select the last "chirp table" (the one just copied before), click on the bar [Progame name] and rename the copied chirp table and then click [Save Program] 
-- Select the renamed chirp table and modify it from Chirp Table generator 
-- **ATTENTION:** check if behind the Chirp Table generator "(on Host PC)" is written!
-- **ATTENTION:** To secure future data from so called Second Trip Echoes ('Ghost Echoes' in the measurements) set the max. Range as close to the maximum of the defined chirp table (Figure above see 'Anti Aliaising max. Rangesing', but naming can also be varying)  
-- only the grey boxes can be modified 
-- if a parameter is changed the other parameters will adjust according to the change you did (changes are visible when clicking in a new box). 
-- After the modification click on [Save Program] in the section -<Chirp program List>- 
-- Click [Send list to Radar] from section -<Chirp program List>- to mirror all chirp tables on the "HOST-PC" on the "RRADAR-PC". It ask for a administrator password 
-- Click **-<MBF/MDF>-** button from the main window (Folder-Icon with MDF on it), on the "General" Tab select the following options: 
-- In the "General"-Tab in the -<Cirp Program>- section select a previously crate Chirp Program
-- In the "General"-Tab in the -<Calibration>- section select a calibration interval in which the instrument does some internal calibration (1000 sec is a good value)
-- In the "General"-Tab in the -<Measurement>- section **UN-CHECK -<Anti-Aliaising enables> (Currently this option is not working in in the software - 2019.07) **
-- In the "General"-Tab in the -<Measurement>- section select a "Noise Filter": 0.0 if all the noise in each range gate should be stored in the Doppler spectrum (*.LV0) and *.LV1 data -> RPG recommends to use at least 6.0 (units dB). The software will only store range gates if data above the set "Noise Filter". 
-- In the "General"-Tab in the -<Data Files>- section to __check__ the options -<Level 0>- , -<Level 1>-  and -<Enable Spectral Compression>- if you wish (NyAlesund data are not Compressed!). The -<Enable Spectral Compression>-option cuts out the noise from spectra and NaNs are stored instead.
-- RPG recommends in the "General"-Tab in the -<Data Files>- section to __check__ -<File Backup on Radar>-. So back-ups of all measurements are stored on the "Radar-PC". If the space on the "Radar-PC" is full no backups are stored and all the measurements are only stored on the "Host-PC". So if this option is used empty the disc of the "Radar-PC" from time to time. 
-- In the "MDF/MBF"-Tab press [store MDF] and save it with desired name. (Recommendation: MDFs and Chirp Tables should have similar names. This helps to identify the connection between MDF and Chirp Table).
-- Click start measurement button "M|->" on top of the main window 
-- Select the new created *.mdf and click on start (Dreck and drop with the mouse does also work)
-- The measurements started successful if in the -<Radar Monitoring>- the first measurements stat to appear.
-- Do a new logbook entry!
+* Click on '''[Load Host Table]''' - check if the bracket at the top shows (on Host PC).
+* Click on '''[Store Radar Table to Host]'''.
+* From drop-down menu '''-<Chirp Program>-''' list select one of the existing chirp tables.
+* Click '''[Copy Prog.]''' to copy the existing chirp table
+** Be aware that ONLY 10 chirp tables can be saved in the software. If more are defined an old one has to be overwritten.
+* From the drop-down menu in '''-<Chirp program List>-''' select the last '''chirp table''' (the one just copied before), click on the bar '''[Progame name]''' and rename the copied chirp table and then click '''[Save Program]'''.
+* Select the renamed chirp table and modify it from '''Chirp Table generator'''.
+** '''ATTENTION''': check if behind the '''Chirp Table generator''' (on Host PC) is written!
+** '''ATTENTION''': secure future data from so called Second Trip Echoes (''Ghost Echoes'' in the measurements) set the max. range as close to the maximum of the defined chirp table (Figure above see ''Anti Aliasing max. Rangesing'', but naming can also be varying).  
+* only the grey boxes can be modified 
+* if a parameter is changed the other parameters will adjust according to the change you did (changes are visible when clicking in a new box). 
+* After the modification click on '''[Save Program]''' in the section '''-<Chirp program List>-''' 
+** Click '''[Send List to Radar]''' from section '''-<Chirp program List>-''' to mirror all chirp tables on the HOST-PC on the RADAR-PC. It asks for an administrator password. 
+** Click '''-<MBF/MDF>-''' button from the main window (Folder-Icon with MDF on it), on the '''General''' Tab select the following options: 
+*** In the '''General'''-Tab in the '''-<Cirp Program>-''' section select a previously crate Chirp Program.
+*** In the '''General'''-Tab in the '''-<Calibration>-''' section select a calibration interval in which the instrument does some internal calibration (1000 sec is a good value).
+*** In the '''General'''-Tab in the '''-<Measurement>-''' section '''UN-CHECK -<Anti-Aliaising enables> (Currently this option is not working in in the software - 2019.07)'''.
+*** In the '''General'''-Tab in the '''-<Measurement>-''' section select a '''Noise Filter''': 0.0 if all the noise in each range gate should be stored in the Doppler spectrum (*.LV0) and *.LV1 data -> RPG recommends to use at least 6.0 (units dB). The software will only store range gates if data above the set '''Noise Filter'''. 
+*** In the '''General'''-Tab in the '''-<Data Files>-''' section to __check__ the options '''-<Level 0>-''' , '''-<Level 1>-'''  and '''-<Enable Spectral Compression>-''' if you wish (NyAlesund data are not Compressed!). The '''-<Enable Spectral Compression>-''' option cuts out the noise from spectra and NaNs are stored instead.
+*** RPG recommends in the '''General'''-Tab in the '''-<Data Files>-''' section to __check__'''-<File Backup on Radar>-'''. So back-ups of all measurements are stored on the '''Radar-PC'''. If the space on the '''Radar-PC''' is full no backups are stored and all the measurements are only stored on the '''Host-PC'''. So if this option is used empty the disc of the '''Radar-PC''' from time to time. 
+*** In the '''MDF/MBF'''-Tab press '''[store MDF]''' and save it with the desired name. (Recommendation: MDFs and Chirp Tables should have similar names. This helps to identify the connection between MDF and Chirp Table).
+*** Click start measurement button '''M|->''' on top of the main window. 
+*** Select the new created *.mdf and click on start (Dreck and drop with the mouse does also work).
+*** The measurements started successfully if in the '''-<Radar Monitoring>-''' the first measurements stats to appear.
+*** Do a new logbook entry!
 
 == Radar data processing ==
 
