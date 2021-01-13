@@ -69,13 +69,13 @@ To run the radar a Software on the HOST-PC and RADAR-CP is installed. These soft
 Generally, the software update procedure is described well in the software-manuals. So please follow the description in the latest manual above. However, some points for the update should be followed for future updates:
 * Do '''not overwrite''' the already '''running software''' version. In case the newer version has bugs, the old version can only be recovered when the older version kept!   
 * Do rename the running '''*.exe''' and '''add the version''' number to the '''*.exe''' (*vX.Y.exe).
-* Do a new logbook entry! So the documentation and a re-tractability of the software updates/operation can be guarantied.   
+* Do a new logbook entry! So the documentation and a re-tractability of the software updates/operation can be guaranteed.   
 
 == Quit the measurements/Shut down the radar ==
 
-* To stop measurements click on "Terminate Measurement" button "|->M"
-* To shut down the radar, click on the "Shutdown radar" button (on the host software)
-* To force a stop the radar can also be switched of pressing the button at the radar directly (VERY LAST OPTION!)
+* To stop measurements click on '''Terminate Measurement''' button '''|->M'''.
+* To shut down the radar, click on the '''Shutdown radar''' button (on the host software).
+* To force a stop the radar can also be switched by pressing the button at the radar directly ('''VERY LAST OPTION!''').
 
 
 == How to perform a receiver calibration with liquid Nitrogen ==
