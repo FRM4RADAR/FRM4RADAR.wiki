@@ -133,7 +133,7 @@ Radar calibration: <!--{{internal:instruments:joyrad-94:rpg-fmcw-94-sp_cloud_rad
 *** Click start measurement button '''M|->''' on top of the main window. 
 *** Select the new created *.mdf and click on start (Dreck and drop with the mouse does also work).
 *** The measurements started successfully if in the '''-<Radar Monitoring>-''' the first measurements stats to appear.
-*** Do a new logbook entry!
+* Do a new logbook entry!
 
 == Radar data processing ==
 
